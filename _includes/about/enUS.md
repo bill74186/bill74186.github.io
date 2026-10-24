@@ -62,8 +62,7 @@
 
 ## 📊 GitHub Statistics
 
-> Nothing much for now<br>
-> Will improve sooner or later🙄
+[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=bill74186)](https://github.com/anuraghazra/github-readme-stats)
 
 ## ✨ Personal Features
 

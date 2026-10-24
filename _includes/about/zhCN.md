@@ -62,8 +62,7 @@
 
 ## 📊 GitHub 数据展示
 
->现在还没有啥东西<br>
->等以后再说🙄
+[![Anurag统计](https://github-readme-stats.vercel.app/api?username=bill74186)](https://github.com/anuraghazra/github-readme-stats)
 
 ## ✨个人特点
 - [x] 注重项目细节、界面交互、操作手感

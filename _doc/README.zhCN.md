@@ -58,7 +58,7 @@
 ### 环境
 
 如果你安装了 [jekyll](http://jekyllcn.com/)，那你只需要在命令行输入`jekyll serve` 或 `jekyll s`就能在本地浏览器中输入`http://127.0.0.1:4000/`预览主题，对主题的修改也能实时展示（需要强刷浏览器）。
-
+如果报错了可以试试`bundle exec jekyll s`，如果只想构建把`serve`换成`build`就行。如果想清理网站文件输入`jekyll clean`
 
 ### 开始
 

@@ -62,8 +62,7 @@
 
 ## 📊 GitHub 資料展示
 
-> 現在還沒有啥東西  
-> 等以後再說🙄
+[![Anurag統計](https://github-readme-stats.vercel.app/api?username=bill74186)](https://github.com/anuraghazra/github-readme-stats)
 
 ## ✨ 個人特點
 
