@@ -57,7 +57,7 @@
 
 ### Environment
 
-If you have [jekyll](http://jekyllcn.com/) installed, you just need to type `jekyll serve` or `jekyll s` in the command line and you can preview the theme in your local browser at `http://127.0.0.1:4000/`. Changes to the theme will be displayed in real time (you may need to hard refresh your browser).
+If you have [jekyll](http://jekyllcn.com/) installed, you just need to type `jekyll serve` or `jekyll s` in the command line and you can preview the theme in your local browser at `http://127.0.0.1:4000/`. Changes to the theme will be displayed in real time (you may need to hard refresh your browser).<br>
 If you get an error, you can try `bundle exec jekyll s`. If you just want to build the site, just replace `serve` with `build`. If you want to clean the site files, type `jekyll clean`.
 
 ### Setup
