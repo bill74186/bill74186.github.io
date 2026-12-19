@@ -24,6 +24,10 @@
 
 </div>
 
+> [!note]
+> Some documents may be outdated, and please help to revise them!<br>
+> 某些文档可能已经过时，也请你帮忙修改！
+
 >
 ### [Check out the blog here 👆](http://bill74186.github.io)
 
