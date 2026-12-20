@@ -147,8 +147,8 @@ var fetchHelper = {
 
 	cacheFirst: function(url){
 		return caches.match(url) 
-			then(resp => resp || this.fetchThenCache(url))
-			catch(_ => {/* eat any errors */})
+			.then(resp => resp || this.fetchThenCache(url))
+			.catch(_ => {/* eat any errors */})
 	}
 }
 
