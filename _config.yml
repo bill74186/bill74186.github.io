@@ -115,7 +115,7 @@ featured-condition-size: 1
 chrome-tab-theme-color: "#000000"
 service-worker: true
 theme-dark: true
-console: "eruda"
+console: "eruda-cn"
 mathjax: true
 future: true
 
