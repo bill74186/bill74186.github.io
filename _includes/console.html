@@ -6,7 +6,7 @@ console.warn('Eruda 控制台已启动');
 </script>
 {% elsif site.console == "eruda-cn" %}
 <!--<script src="https://cdn.jsdelivr.net/npm/eruda-cn"></script>-->
-<script src="js/eruda.js"></script>
+<script src="{{ "/js/eruda.js" | prepend: site.baseurl }}"></script>
 <script>
 eruda.init();
 console.warn('Eruda 中文控制台已启动');
