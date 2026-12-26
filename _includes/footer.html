@@ -21,7 +21,27 @@
 </footer>
 
 <!-- Console -->
-{% include console.html %}
+{% if site.console == "eruda" %}
+<script src="https://cdn.jsdelivr.net/npm/eruda"></script>
+<script>
+eruda.init();
+console.warn('Eruda 控制台已启动');
+</script>
+{% elsif site.console == "eruda-cn" %}
+<!--<script src="https://cdn.jsdelivr.net/npm/eruda-cn"></script>-->
+<script src="{{ "/js/eruda.js" | prepend: site.baseurl }}"></script>
+<script>
+eruda.init();
+console.warn('Eruda 中文控制台已启动');
+</script>
+{% elsif site.console == "vconsole" %}
+<script src="https://cdn.jsdelivr.net/npm/vconsole/dist/vconsole.min.js"></script>
+<script>
+new VConsole();
+console.warn('vConsole 控制台已启动');
+</script>
+{% endif %}
+
 
 <!-- jQuery -->
 <script src="{{ "/js/jquery.min.js " | prepend: site.baseurl }}"></script>

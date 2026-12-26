@@ -19,6 +19,6 @@
         "start": "bundle exec jekyll serve",
         "dev": "grunt watch & npm run start",
         "boil": "git push boilerplate boilerplate:master",
-        "push": "git push origin master --tag"
+        "push": "git push origin main --tag"
     }
 }
