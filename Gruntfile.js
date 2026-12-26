@@ -5,8 +5,8 @@ module.exports = function(grunt) {
 		pkg: grunt.file.readJSON('package.json'),
 		uglify: {
 			main: {
-				src: 'js/<%= pkg.name %>.js',
-				dest: 'js/<%= pkg.name %>.min.js'
+				src: 'js/<%= pkg.assets.js %>.js',
+				dest: 'js/<%= pkg.assets.js %>.min.js'
 			}
 		},
 		banner: '/*!\n' +
@@ -20,13 +20,17 @@ module.exports = function(grunt) {
 					banner: '<%= banner %>'
 				},
 				files: {
-					src: ['css/style.css', 'css/style.min.css', 'js/<%= pkg.name %>.min.js']
+					src: [
+						'css/<%= pkg.assets.css %>.css',
+						'css/<%= pkg.assets.css %>.min.css',
+						'js/<%= pkg.assets.js %>.min.js'
+					]
 				}
 			}
 		},
 		watch: {
 			scripts: {
-				files: ['js/<%= pkg.name %>.js'],
+				files: ['js/<%= pkg.assets.js %>.js'],
 				tasks: ['uglify'],
 				options: {
 					spawn: false,
