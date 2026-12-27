@@ -32,11 +32,9 @@ permalink: pretty
 paginate: 5
 exclude:
   [
-    "Gruntfile.js",
     "Gemfile",
     "Gemfile.lock",
     "package.json",
-    "package-lock.json",
     ".git",
     ".gitignore",
     "README.md",

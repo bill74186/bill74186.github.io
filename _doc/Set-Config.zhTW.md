@@ -67,11 +67,9 @@ permalink: pretty    # （不用管）使用pretty美化永久連結
 paginate: 5    # !一頁你準備放幾篇文章
 exclude:
   [
-    "Gruntfile.js",
     "Gemfile",
     "Gemfile.lock",
     "package.json",
-    "package-lock.json",
     ".git",
     ".gitignore",
     "README.md",
@@ -261,11 +259,9 @@ permalink: pretty    # 使用pretty美化永久連結
 paginate: 5    # 一頁你準備放幾篇文章
 exclude:
   [
-    "Gruntfile.js",
     "Gemfile",
     "Gemfile.lock",
     "package.json",
-    "package-lock.json",
     ".git",
     ".gitignore",
     "README.md",

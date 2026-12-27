@@ -67,11 +67,9 @@ permalink: pretty    # (No need to worry) Use "pretty" to beautify permalinks
 paginate: 5    # !How many articles to display per page
 exclude:
   [
-    "Gruntfile.js",
     "Gemfile",
     "Gemfile.lock",
     "package.json",
-    "package-lock.json",
     ".git",
     ".gitignore",
     "README.md",
@@ -261,11 +259,9 @@ permalink: pretty    # Use "pretty" to beautify permalinks
 paginate: 5    # How many articles to display per page
 exclude:
   [
-    "Gruntfile.js",
     "Gemfile",
     "Gemfile.lock",
     "package.json",
-    "package-lock.json",
     ".git",
     ".gitignore",
     "README.md",
